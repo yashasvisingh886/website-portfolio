@@ -13,14 +13,16 @@ body {
     height: 50px;
     padding-top: 20px;
     border-radius: 40px;
-    width: 95%;
+    /* responsive: fluid side offsets (width:95% + fixed margins overflowed below ~1600px) */
+    left: 40px;
+    right: 40px;
     background: #6a5176;
     backdrop-filter: blur(10px);
     text-transform: capitalize;
     font-size: 25px;
     position: fixed;
     font-family: "Fredoka", sans-serif;
-    margin: 20px 40px;
+    margin: 20px 0 0;
     font-weight: 60px;
     z-index: 1;
 }
@@ -56,15 +58,7 @@ body {
     scale: 0.1deg;
     transition: 2s;
 } */
-.intro p {
-    text-transform: capitalize;
-    padding-top: 31px;
-    font-family: "Montserrat", sans-serif;
-    color: #FFFFFF;
-    word-spacing: 4px;
-    font-size: 15.5px;
-    line-height: 1.5;
-}
+
 
 .intro {
     margin-top: -60px;
@@ -155,282 +149,6 @@ body {
 .btnmain {
     display: flex;
 }
-
-.codeid span {
-    color: #FFFFFF;
-    /* padding-left: 5px; */
-    padding: 10px;
-    border-radius: 50%;
-    background-color: #2c203b;
-    /* margin: 60px; */
-    font-family: "Montserrat", sans-serif;
-}
-
-.codeid span i {
-    margin-top: 16px;
-}
-.codeid p
-{
-    color: white;
-}
-.codeid {
-    margin: 20px;
-    text-align: center;
-    background-color: #8a5e9f;
-    border-radius: 10px;
-    width: 200px;
-    height: 50px;
-    position: absolute;
-    left: 1030px;
-    top: -170px;
-    text-transform: capitalize;
-    z-index: 90px;
-    font-family: "Montserrat", sans-serif;
-    animation: updown 5s ease infinite;
-}
-
-@keyframes updown {
-    0% {
-        transform: translate(0, 0);
-    }
-
-    100% {
-        transform: translate(0, -20px);
-    }
-}
-
-
-.codedes {
-    margin: 20px;
-    text-align: center;
-    background-color: #8a5e9f;
-    border-radius: 10px;
-    width: 200px;
-    height: 50px;
-    position: absolute;
-    bottom: 317px;
-    left: 1284px;
-    z-index: 90px;
-    font-family: "Montserrat", sans-serif;
-    /* animation: move 0.4s linear infinite; */
-}
-.codedes p
-{
-    color: white;
-}
-.codedes span {
-    color: #FFFFFF;
-    padding-left: 5px;
-    font-family: "Montserrat", sans-serif;
-}
-
-.codedes span i {
-    margin-top: 8px;
-    padding: 10px;
-    border-radius: 50%;
-    background-color: #2c203b
-}
-
-
-.code span {
-    color: #FFFFFF;
-    padding-left: 5px;
-    font-family: "Montserrat", sans-serif;
-}
-.code p
-{
-    color: white;
-}
-.code {
-    margin: 20px;
-    text-align: center;
-    background-color: #8a5e9f;
-    /* box-shadow: white 2px 5px 30px; */
-    border-radius: 10px;
-    width: 200px;
-    height: 50px;
-    position: absolute;
-    bottom: 535px;
-    left: 985px;
-    z-index: 90px;
-    font-family: "Montserrat", sans-serif;
-    animation: updown 5s ease infinite;
-}
-
-@keyframes updown {
-    0% {
-        transform: translate(0, 0);
-    }
-
-    100% {
-        transform: translate(0, -20px);
-    }
-}
-
-
-.code span i {
-    margin-top: 8px;
-    padding: 10px;
-    border-radius: 50%;
-    background-color: #2c203b
-}
-
-.codes {
-    position: relative;
-    font-family: "Montserrat", sans-serif;
-    animation: updown 5s ease infinite;
-}
-
-@keyframes updown {
-    0% {
-        transform: translate(0, 0);
-    }
-
-    100% {
-        transform: translate(0, -20px);
-    }
-}
-
-.codeidd span {
-    color: #FFFFFF;
-    /* padding-left: 5px; */
-    padding: 10px;
-    border-radius: 50%;
-    background-color: #2c203b;
-    /* margin: 60px; */
-    font-family: "Montserrat", sans-serif;
-}
-
-.codeidd span i {
-    margin-top: 16px;
-}
-
-.codeidd {
-    margin: 20px;
-    text-align: center;
-    background-color: #8a5e9f;
-    border-radius: 10px;
-    /* width: 102px; */
-    padding-right: 10px 10px 10px 10px;
-    height: 50px;
-    position: absolute;
-    left: 1166px;
-    top: -114px;
-    text-transform: capitalize;
-    z-index: 90px;
-    font-family: "Montserrat", sans-serif;
-    animation: updown 5s ease infinite;
-    padding-right: 10px;
-    padding-left: 5px
-}
-
-@keyframes updown {
-    0% {
-        transform: translate(0, 0);
-    }
-
-    100% {
-        transform: translate(0, -20px);
-    }
-}
-
-
-.codedess {
-    margin: 20px;
-    text-align: center;
-    background-color: #8a5e9f;
-    border-radius: 10px;
-    /* width: 102px; */
-    height: 50px;
-    position: absolute;
-    bottom: 206px;
-    left: 1299px;
-    z-index: 90px;
-    font-family: "Montserrat", sans-serif;
-    /* animation: move 0.4s linear infinite; */
-    padding-right: 10px;
-}
-
-.codedess span {
-    color: #FFFFFF;
-    padding-left: 5px;
-    font-family: "Montserrat", sans-serif;
-}
-
-.codedess span i {
-    margin-top: 8px;
-    padding: 10px;
-    border-radius: 50%;
-    background-color: #2c203b
-}
-
-
-.codee span {
-    color: #FFFFFF;
-    padding-left: 5px;
-    font-family: "Montserrat", sans-serif;
-}
-
-.codee {
-    margin: 20px;
-    text-align: center;
-    background-color: #8a5e9f;
-    /* box-shadow: white 2px 5px 30px; */
-    border-radius: 10px;
-    /* width: 102px; */
-    height: 50px;
-    position: absolute;
-    bottom: 406px;
-    left: 1125px;
-    z-index: 90px;
-    font-family: "Montserrat", sans-serif;
-    animation: updown 5s ease infinite;
-    padding-right: 10px;
-}
-.codee p
-{
-    color: white;
-}
-@keyframes updown {
-    0% {
-        transform: translate(0, 0);
-    }
-
-    100% {
-        transform: translate(0, -20px);
-    }
-}
-
-
-.codee span i {
-    margin-top: 8px;
-    padding: 10px;
-    border-radius: 50%;
-    background-color: #2c203b
-}
-.codee p
-{
-    color: white;
-}
-.codess {
-    position: relative;
-    font-family: "Montserrat", sans-serif;
-    animation: updown 5s ease infinite;
-}
-.codess p
-{
-    color: white;
-}
-@keyframes updown {
-    0% {
-        transform: translate(0, 0);
-    }
-
-    100% {
-        transform: translate(0, -20px);
-    }
-}
-
 
 .footer {
     background: #6a5176;
@@ -2337,4 +2055,309 @@ hr {
 {
     text-transform: capitalize;
  margin-top: 10%;
+}
+/* ==========================================================================
+   Editorial box system: Home + About layouts.
+   Home hero and About sections are composed as structured cards/bands.
+   Uses only the site's existing palette, fonts, and content.
+   ========================================================================== */
+
+/* ---------- Home hero composition ---------- */
+.main {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 32px 40px 60px;
+}
+
+.child {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 32px;
+    align-items: stretch;
+    padding: 0;
+}
+
+.intro {
+    width: auto;
+    margin: 0;
+    background: #1f1733;
+    border-radius: 20px;
+    padding: 56px 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.intro h1 {
+    padding-top: 0;
+    font-size: 34px;
+}
+
+.intro h1 span {
+    font-size: 72px;
+    line-height: 1.05;
+}
+
+#text {
+    font-size: 24px;
+    color: #e0b7f3;
+}
+
+.photo {
+    height: auto;
+    margin: 0;
+    background: #f5e7fc;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.photo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 0;
+    border-radius: 20px;
+}
+
+.introband {
+    background: #f5e7fc;
+    border-radius: 20px;
+    padding: 44px 48px;
+    margin-top: 32px;
+}
+
+.introband p {
+    font-family: "Montserrat", sans-serif;
+    color: #211535;
+    font-size: 17px;
+    line-height: 1.7;
+    text-transform: capitalize;
+    word-spacing: 4px;
+}
+
+.btnmain {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-top: 32px;
+}
+
+.button {
+    margin-top: 0;
+    padding: 0;
+}
+
+.button a {
+    display: block;
+    text-align: center;
+    font-size: 22px;
+    padding: 26px 30px;
+}
+
+/* ---------- About card sections ---------- */
+.abouth {
+    background: #1f1733;
+    border-radius: 20px;
+    max-width: 1400px;
+    margin: 60px auto 0;
+    padding: 56px;
+    gap: 48px;
+}
+
+.education {
+    background: #f5e7fc;
+    border-radius: 20px;
+    max-width: 1400px;
+    margin: 32px auto 0;
+    padding: 56px 48px;
+}
+
+.education h2 {
+    font-size: 44px;
+    background: none;
+    color: #211535;
+    margin-bottom: 36px;
+}
+
+.skillscard {
+    background: #1f1733;
+    border-radius: 20px;
+    max-width: 1400px;
+    margin: 32px auto 60px;
+    padding: 56px 48px;
+}
+
+.skillscard .skills {
+    margin: 0 0 32px;
+}
+
+/* ==========================================================================
+   Home hero art direction: asymmetric editorial composition.
+   Layered grid + oversized type + arch photo frame + small graphic details.
+   Palette, fonts, and content stay exactly as they were.
+   ========================================================================== */
+.main {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "hero" "intro" "cta";
+    row-gap: 32px;
+    overflow: hidden;
+}
+
+.child {
+    grid-area: hero;
+    grid-template-columns: 1.12fr 0.88fr;
+    position: relative;
+}
+
+
+
+.intro {
+    position: relative;
+}
+
+.intro::before {
+    content: "01";
+    position: absolute;
+    top: 26px;
+    right: 36px;
+    font-family: "Fredoka", sans-serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+    color: #8a5e9f;
+}
+
+.intro h1 {
+    letter-spacing: 3px;
+}
+
+.intro h1 span {
+    font-size: clamp(64px, 8.5vw, 132px);
+    white-space: nowrap;
+    letter-spacing: -0.01em;
+}
+
+#text {
+    margin-top: 14px;
+}
+
+#text::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 3px;
+    background: #8a5e9f;
+    border-radius: 2px;
+    margin-top: 20px;
+}
+
+.intro .hero-meta {
+    display: block;
+    margin-top: 26px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #e0b7f3;
+}
+
+.intro .hero-meta::before {
+    content: "\2726\A0";
+}
+
+.photo {
+    grid-column: 2;
+    grid-row: 1;
+    position: relative;
+    z-index: 1;
+    align-self: start;
+    margin-top: 64px;
+    aspect-ratio: 4 / 3;
+    border-radius: 160px 160px 20px 20px;
+}
+
+.photo::before {
+    content: "";
+    position: absolute;
+    inset: -16px;
+    border: 2px solid #8a5e9f;
+    border-radius: 176px 176px 36px 36px;
+    pointer-events: none;
+}
+
+.photo img {
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom;
+    border-radius: 160px 160px 20px 20px;
+}
+
+
+
+
+
+
+
+.spark {
+    position: absolute;
+    z-index: 6;
+    color: #e0b7f3;
+    pointer-events: none;
+    line-height: 1;
+}
+
+.spark.s1 {
+    top: 68px;
+    right: 108px;
+    font-size: 24px;
+}
+
+.spark.s2 {
+    top: 12%;
+    right: 5%;
+    font-size: 20px;
+}
+
+
+
+.introband {
+    grid-area: intro;
+    position: relative;
+    margin-top: 0;
+}
+
+.introband::before {
+    content: "02";
+    position: absolute;
+    top: 24px;
+    right: 32px;
+    font-family: "Fredoka", sans-serif;
+    font-size: 15px;
+    letter-spacing: 3px;
+    color: #6a5176;
+}
+
+.btnmain {
+    grid-area: cta;
+    position: relative;
+    margin-top: 0;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+}
+
+.btnmain::before {
+    content: "03";
+    position: absolute;
+    top: -25px;
+    right: 6px;
+    font-family: "Fredoka", sans-serif;
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: #8a5e9f;
+}
+
+/* Home navbar occupies normal document flow above the hero. */
+body.home .header {
+    position: static;
+    margin: 20px 40px 0;
 }

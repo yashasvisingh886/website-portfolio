@@ -1,0 +1,703 @@
+/* ==========================================================================
+   media.css â€” responsive overrides for the portfolio website.
+   Loaded AFTER portfolio.css on every page, so these rules win at equal
+   specificity. Desktop-first: nothing here applies above 1200px, and the
+   large-desktop design is left untouched.
+   Breakpoints: 1200px (small laptops), 992px (tablets), 768px (large
+   phones / small tablets), 576px (phones). All rules below are fluid
+   (%, max-width), so 320pxâ€“430px phones are covered by the 576px block.
+   ========================================================================== */
+
+/* Safety net: never allow horizontal scrolling. This also clips the AOS
+   entrance transforms at the viewport edges on touch devices. */
+html,
+body {
+    overflow-x: hidden;
+}
+
+/* ================= 1200px and below: small laptops ================= */
+@media (max-width: 1200px) {
+
+    /* Nav: tighten the wide desktop gap so the links fit. */
+    .header .menu ul {
+        gap: 90px;
+    }
+
+    .header {
+        font-size: 22px;
+    }
+
+    /* Image + text showcase rows stay side-by-side but turn fluid, so the
+       fixed-pixel image boxes (400â€“900px) cannot overflow the viewport.
+       Attribute selectors catch every numbered variant (.img1â€¦img56,
+       .cloudcone1â€¦cloudcone55, .para1â€¦para55) without touching the HTML. */
+    div[class^="cloudcone"] {
+        gap: 24px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    div[class^="img"] {
+        width: 100%;
+        max-width: 54%;
+        height: auto;
+    }
+
+    div[class^="img"] img,
+    .php img {
+        height: auto;
+    }
+
+    .php {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    div[class^="para"] {
+        width: 100%;
+        max-width: 36%;
+    }
+
+    /* Centered intro paragraphs (.bg + .para20â€¦) are not in a row, so they
+       keep a comfortable reading width instead of the 36% above. */
+    .bg div[class^="para"] {
+        width: 90%;
+        max-width: 680px;
+    }
+
+    /* The three-item pamphlet row may wrap instead of squeezing. */
+    div.cloudcone8 {
+        flex-wrap: wrap;
+    }
+
+    /* Illustration gallery pair (same specificity as the generic img rule
+       above, so order matters: these come after and win the tie). */
+    div.imgg {
+        width: 100%;
+        max-width: none;
+    }
+
+    div.imgg1,
+    div.imgg2 {
+        max-width: 47%;
+    }
+
+    /* Project intro bands keep their row layout, slightly tightened. */
+    .name h2 {
+        font-size: 38px;
+    }
+
+    .aboutp1 h2,
+    .aboutp2 h2 {
+        font-size: 30px;
+    }
+
+    /* Card side gutters below the 1400px max-width. */
+    .abouth,
+    .education,
+    .skillscard {
+        margin-left: 24px;
+        margin-right: 24px;
+    }
+
+    /* Soften the hero photo offset on smaller laptops. */
+    .photo {
+        margin-top: 48px;
+    }
+}
+
+/* ================= 992px and below: tablets ================= */
+@media (max-width: 992px) {
+
+    .header .menu ul {
+        gap: 40px;
+    }
+
+    .header {
+        font-size: 19px;
+    }
+
+    /* Hero stacks: intro above, photo below. */
+    .child {
+        grid-template-columns: 1fr;
+    }
+
+    .spark {
+        display: none;
+    }
+
+    .intro {
+        padding: 40px 32px;
+    }
+
+    .photo {
+        grid-column: 1;
+        grid-row: auto;
+        width: 100%;
+        max-width: 560px;
+        margin: 0 auto;
+    }
+
+    .photo img {
+        height: 100%;
+        object-fit: cover;
+        object-position: bottom;
+    }
+
+
+    /* About intro stacks. */
+    .abouth {
+        flex-direction: column;
+        margin: 40px 24px 0;
+        padding: 40px 32px;
+    }
+
+    .hello {
+        width: 100%;
+    }
+
+    .photoo {
+        width: 100%;
+        max-width: 520px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .photoo img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* Education cards: roomier row (they stack at 768px). */
+    .edu,
+    .edutwo,
+    .eduthree {
+        width: 30%;
+        box-sizing: border-box;
+    }
+
+    /* Project intro bands stack. */
+    .project,
+    .project2 {
+        flex-direction: column;
+        gap: 30px;
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .aboutp1,
+    .aboutp2 {
+        width: 100%;
+        max-width: 720px;
+    }
+
+    .name h1,
+    .name2 h1 {
+        height: auto;
+        min-height: 70px;
+        padding: 12px 30px;
+        font-size: 34px;
+    }
+
+    /* Showcase rows stack: image above, text below. */
+    div[class^="cloudcone"] {
+        flex-direction: column;
+    }
+
+    div[class^="img"] {
+        width: 100%;
+        max-width: 640px;
+        height: auto;
+    }
+
+    div.imgg {
+        flex-direction: column;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    div.imgg1,
+    div.imgg2 {
+        max-width: 640px;
+    }
+
+    .php {
+        max-width: 340px;
+    }
+
+    div[class^="para"] {
+        width: 100%;
+        max-width: 640px;
+        text-align: center;
+    }
+
+
+    /* Contact stacks. */
+    .contact-info {
+        flex-direction: column;
+        gap: 48px;
+    }
+
+    .contact-info h4 {
+        font-size: 28px;
+    }
+
+    .contact-info a {
+        font-size: 22px;
+    }
+
+    .contactinfo h2 {
+        font-size: 38px;
+    }
+
+    .contactinfo p {
+        font-size: 22px;
+    }
+
+    /* Portfolio. */
+    .portfolio h1 {
+        font-size: 44px;
+    }
+
+    .grid {
+        padding: 0 16px;
+    }
+
+    /* About extras. */
+    .abouttt h1 {
+        font-size: 48px;
+    }
+
+    .abouttt {
+        line-height: 1.6;
+    }
+
+    .introband {
+        margin-top: 24px;
+        padding: 36px 32px;
+    }
+
+    .introband p {
+        padding-right: 60px;
+    }
+
+
+    .education,
+    .skillscard {
+        padding: 40px 32px;
+    }
+
+    .skills {
+        font-size: 30px;
+    }
+
+    .footer {
+        padding: 48px 40px;
+    }
+}
+
+/* ================= 768px and below: large phones ================= */
+@media (max-width: 768px) {
+
+    /* Compact fixed nav pill; links may wrap to a centered second row. */
+    .header {
+        left: 12px;
+        right: 12px;
+        margin-top: 10px;
+        height: auto;
+        padding: 12px 10px;
+        font-size: 17px;
+        border-radius: 24px;
+    }
+
+    .header .menu ul {
+        gap: 10px 22px;
+        flex-wrap: wrap;
+    }
+
+    .header .menu a {
+        display: inline-block;
+        padding: 8px 6px;
+    }
+
+    body.home .header {
+        margin: 10px 12px 0;
+    }
+
+    /* Clear the fixed header (page % paddings shrink with the viewport). */
+    .main {
+        padding: 24px 24px 40px;
+    }
+
+    .portfolio {
+        padding: 110px 16px 60px;
+    }
+
+    .project,
+    .project2 {
+        padding: 110px 20px 40px;
+    }
+
+    .abouttt {
+        padding-top: 110px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .bg {
+        margin-top: 60px;
+    }
+
+    .introband {
+        margin-top: 20px;
+        padding: 32px 24px;
+    }
+
+    .education h2 {
+        font-size: 32px;
+        margin-bottom: 28px;
+    }
+
+    .contactinfo {
+        padding: 100px 20px 30px;
+    }
+
+    .contactinfo h2 {
+        padding-top: 0;
+        font-size: 30px;
+    }
+
+    .contactinfo p {
+        font-size: 18px;
+    }
+
+    h1,
+    h2 {
+        text-wrap: balance;
+    }
+
+    .intro h1 {
+        font-size: 22px;
+    }
+
+    .intro h1 span {
+        font-size: 54px;
+    }
+
+    /* Education cards stack. */
+    .study {
+        flex-direction: column;
+    }
+
+    .edu,
+    .edutwo,
+    .eduthree {
+        width: 100%;
+        max-width: 420px;
+        box-sizing: border-box;
+    }
+
+    /* Skill bars: pull the large fixed left offset in. */
+    .w3-border,
+    .w3-border2,
+    .w3-border3,
+    .w3-border4,
+    .w3-border5 {
+        margin-left: 1.5rem;
+    }
+
+    .software h2 {
+        font-size: 24px;
+    }
+
+    .software h3 {
+        font-size: 24px;
+    }
+
+    .contact-info a {
+        font-size: 19px;
+    }
+
+    .contact-info a,
+    .mail p,
+    .footer a {
+        overflow-wrap: anywhere;
+    }
+
+    /* Grid can always shrink to one column, even at 320px. */
+    .grid {
+        grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    }
+
+    .name h2,
+    .name2 h2 {
+        font-size: 30px;
+        line-height: 1.3;
+    }
+
+    .aboutp1 h2,
+    .aboutp2 h2 {
+        font-size: 24px;
+    }
+
+    div[class^="para"] h1 {
+        font-size: 26px;
+    }
+
+    .portfolio h1 {
+        font-size: 36px;
+    }
+
+    .abouttt h1 {
+        font-size: 38px;
+    }
+
+    .skills {
+        font-size: 26px;
+    }
+
+    .abouth {
+        margin-top: 32px;
+        margin-bottom: 0;
+    }
+
+    .abouth h2 {
+        font-size: 24px;
+    }
+
+
+    .buttons a {
+        margin-bottom: 12px;
+    }
+
+    .footer {
+        padding: 40px 24px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        gap: 28px;
+    }
+
+    .avail {
+        margin-left: 0;
+        padding: 0 16px;
+    }
+
+    .closing {
+        font-size: 19px;
+    }
+}
+
+/* ================= 576px and below: phones ================= */
+@media (max-width: 576px) {
+
+    .header {
+        font-size: 15px;
+        padding: 10px 8px;
+    }
+
+    .header .menu ul {
+        gap: 6px 14px;
+    }
+
+    body.home .header {
+        margin: 8px 8px 0;
+    }
+
+    .main {
+        padding: 20px 16px 32px;
+    }
+
+    .child {
+        gap: 20px;
+    }
+
+    .intro h1 {
+        font-size: 20px;
+    }
+
+    .intro h1 span {
+        font-size: 42px;
+    }
+
+    /* Full-width stacked buttons for easy tapping. */
+    .btnmain {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .button {
+        margin-top: 0;
+        padding: 0;
+    }
+
+    .button a {
+        display: block;
+        text-align: center;
+        font-size: 17px;
+        box-sizing: border-box;
+    }
+
+    .contact-info {
+        gap: 40px;
+    }
+
+    .contact-info h4 {
+        font-size: 24px;
+        margin-bottom: 24px;
+    }
+
+    .contact-info a {
+        font-size: 17px;
+    }
+
+    .buttonn a {
+        padding: 14px 20px;
+        overflow-wrap: anywhere;
+    }
+
+    .contactinfo h2 {
+        font-size: 26px;
+        letter-spacing: 2px;
+    }
+
+    .contactinfo p {
+        font-size: 16px;
+    }
+
+    .portfolio h1 {
+        font-size: 32px;
+    }
+
+    .card img {
+        height: 220px;
+    }
+
+    .abouttt h1 {
+        font-size: 32px;
+    }
+
+    .abouttt p {
+        font-size: 16px;
+    }
+
+    .skills {
+        font-size: 22px;
+    }
+
+    .abouth h2 {
+        font-size: 21px;
+    }
+
+    .abouth,
+    .education,
+    .skillscard {
+        margin-left: 16px;
+        margin-right: 16px;
+        padding: 32px 20px;
+    }
+
+    .intro {
+        padding: 32px 24px;
+    }
+
+    .introband {
+        margin-top: 16px;
+        padding: 28px 20px;
+    }
+
+    .education h2 {
+        font-size: 28px;
+        margin-bottom: 24px;
+    }
+
+    .abouth h1 {
+        font-size: 22px;
+    }
+
+    .edu h3,
+    .edutwo h3,
+    .eduthree h3 {
+        font-size: 28px;
+    }
+
+    .edu h4,
+    .edu h5,
+    .edu h6,
+    .edutwo h4,
+    .edutwo h5,
+    .edutwo h6,
+    .eduthree h4,
+    .eduthree h5,
+    .eduthree h6 {
+        font-size: 16px;
+    }
+
+    .name h1,
+    .name2 h1 {
+        font-size: 28px;
+    }
+
+    .name h2,
+    .name2 h2 {
+        font-size: 25px;
+    }
+
+    .aboutp1 h2,
+    .aboutp2 h2 {
+        font-size: 21px;
+    }
+
+    .p1,
+    .p2 {
+        font-size: 17px;
+    }
+
+    div[class^="para"] h1 {
+        font-size: 22px;
+        padding-bottom: 16px;
+    }
+
+    div[class^="para"] {
+        line-height: 1.7;
+    }
+
+    div[class^="cloudcone"] {
+        padding-left: 16px;
+        padding-right: 16px;
+        margin-top: 8%;
+    }
+
+    .project,
+    .project2 {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .software h2 {
+        font-size: 20px;
+    }
+
+    .software h3 {
+        font-size: 19px;
+    }
+
+    .w3-border,
+    .w3-border2,
+    .w3-border3,
+    .w3-border4,
+    .w3-border5 {
+        margin: 10px 1rem 40px;
+    }
+
+    .footer {
+        padding: 36px 20px;
+    }
+
+    .copyright {
+        font-size: 12px;
+    }
+}
